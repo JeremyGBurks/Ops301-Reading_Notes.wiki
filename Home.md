@@ -2,4 +2,4 @@ Welcome to the Ops301-Reading_Notes wiki!
 
 ***
 
-![](https://i1.wp.com/www.additudemag.com/wp-content/uploads/2016/11/School.3Rs.Memory_help_for_ADHD_students_reading_to_remember.Article.4026.dictionary_highlight_learning.ts_169276858-3.jpg?resize=1280%2C720px&ssl=1)
+![](https://miro.medium.com/max/1400/1*VJ6kL5o4qHCRNu7NsxH5FQ.jpeg)
