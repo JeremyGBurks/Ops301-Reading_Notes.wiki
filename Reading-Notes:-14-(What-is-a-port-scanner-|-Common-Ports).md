@@ -46,3 +46,7 @@ We used nmap to scan ports on our network for our final lab. This would have bee
 
 ### Sources cited
 [What is a port scanner hows does it work--article--](https://www.varonis.com/blog/port-scanning-techniques)
+
+The assigned Professor Messer video covered all of the main ports that we will come across in networking. He gives brief details regarding each.
+
+[Professor Messer video on ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
